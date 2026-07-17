@@ -135,6 +135,8 @@ For SQLite, tables are created automatically on startup. For production (Postgre
 
 MIT
 
+## Author
+'' Abhishek R ''
 ---
 
 Made with ❤️ using FastAPI.
